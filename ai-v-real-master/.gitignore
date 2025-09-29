@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+*.env
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Large model files
+# Model files are usually large and should not be tracked by Git.
+# Provide a download link in README.md instead.
+*.h5
+model/
+
+# Uploaded files
+# The 'uploads' directory contains user-uploaded content and should be ignored.
+static/uploads/
+
+# Operating System files
+.DS_Store
+Thumbs.db
